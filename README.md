@@ -7,15 +7,12 @@
 [![GitHub release](https://img.shields.io/github/v/release/luismpenholato/queryforge-mcp?label=release)](https://github.com/luismpenholato/queryforge-mcp/releases)
 [![License: MIT](https://img.shields.io/github/license/luismpenholato/queryforge-mcp)](LICENSE)
 [![Node.js](https://img.shields.io/node/v/@luispenholato/queryforge-mcp)](https://nodejs.org/)
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/luismpenholato?label=Sponsor&logo=github)](https://github.com/sponsors/luismpenholato)
 
 QueryForge is a local-first MCP server and programmatic TypeScript library for reviewing .NET LINQ, Entity Framework and Dapper query performance.
 
 It analyzes C# query snippets and returns conservative suggestions for common performance smells. It is designed for development and code review — not automatic refactoring.
 
 The public API powers QueryForge Editor and is also designed for CLI, CI and custom integrations.
-
-This is free local developer tooling. GitHub Sponsors is optional support for maintenance — QueryForge is not a Sponsors-gated product.
 
 [Install as MCP](#install-as-mcp) · [TypeScript API](#programmatic-api) · [Tools](#mcp-tools) · [Examples](#example-usage) · [When not to trust a finding](#when-not-to-trust-a-finding) · [Rules](#rules) · [Development](#install-from-source)
 
@@ -498,22 +495,8 @@ Use fictional English domain names only (`Product`, `Category`, `Order`, `Custom
 - [Security Policy](SECURITY.md)
 - [Report a bug](https://github.com/luismpenholato/queryforge-mcp/issues/new?template=bug_report.yml)
 - [Request a feature](https://github.com/luismpenholato/queryforge-mcp/issues/new?template=feature_request.yml)
-- [Support the project](https://github.com/sponsors/luismpenholato)
 
 Pull requests run CI (`npm run validate`).
-
-## Support the project
-
-QueryForge Editor and QueryForge MCP are free, open source, local-first and fully usable without sponsorship.
-
-Optional support through [GitHub Sponsors](https://github.com/sponsors/luismpenholato) funds continued maintenance:
-
-- analyzer and diagnostic improvements;
-- new structured safe Quick Fixes;
-- editor, MCP and developer tooling compatibility;
-- documentation and testing;
-- issue resolution;
-- long-term open-source maintenance.
 
 ## Release process
 
